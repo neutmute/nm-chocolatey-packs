@@ -11,10 +11,10 @@ $ErrorActionPreference = 'Stop';
 $packageName= 'AgentRansack'
 $toolsDir   = $(Split-Path -parent $MyInvocation.MyCommand.Definition)
 #download links can be found at https://www.mythicsoft.com/agentransack/download/
-$url        = 'https://download.mythicsoft.com/flp/3566/oun.aqt1ebc7/agentransack_x86_msi_3566.zip'
-$url64      = 'https://download.mythicsoft.com/flp/3566/oun.aqt1ebc7/agentransack_x64_msi_3566.zip'
-$fileLocation = Join-Path $toolsDir 'agentransack_x86_3566.msi'
-$fileLocation64 = Join-Path $toolsDir 'agentransack_x64_3566.msi'
+$url        = 'https://download.mythicsoft.com/flp/3568/uwf5zkn.ctz5MUW4abu/agentransack_x86_msi_3568.zip'
+$url64      = 'https://download.mythicsoft.com/flp/3568/uwf5zkn.ctz5MUW4abu/agentransack_x64_msi_3568.zip'
+$fileLocation = Join-Path $toolsDir 'agentransack_x86_3568.msi'
+$fileLocation64 = Join-Path $toolsDir 'agentransack_x64_3568.msi'
 
 $packageArgs = @{
   packageName   = $packageName
@@ -29,9 +29,9 @@ $packageArgs = @{
   validExitCodes= @(0)
 
   softwareName  = 'AgentRansack'
-  checksum      = '28271715b2572dae067a203ffa6ee0bd2db8c87b43f4b72431708cab0551a28a'
+  checksum      = 'e10d13a54fb88d9af818005fd1a30556785a8da6799163e96d69b68a961c1f78'
   checksumType  = 'sha256'
-  checksum64    = '05f7ef76d27b794280c2c949fdce558e3f8fc64b2fed02d433177964c166635d'
+  checksum64    = '8edb4a4ddc49572e5c18a369699636aef9fdf65a7857247795d1b5f831e64326'
   checksumType64= 'sha256'
 }
 
