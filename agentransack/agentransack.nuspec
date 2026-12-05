@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>agentransack</id>
-    <version>2022.3568</version>
+    <version>2022.3569</version>
     <title>Agent Ransack</title>
     <authors>Mythicsoft</authors>
     <owners>seventypercent</owners>
@@ -16,9 +16,7 @@
     <copyright>Mythicsoft</copyright>
     <tags>admin</tags>
     <releaseNotes>
-* Improved preview of images in Preview tab.
-* Bug fix: Visual Studio editor setting not 'sticking'.
-* Other minor changes/fixes.
+* Security fixes for 7zip library (26.06).
     </releaseNotes>
   </metadata>
 </package>
